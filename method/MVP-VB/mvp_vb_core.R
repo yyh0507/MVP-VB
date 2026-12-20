@@ -30,7 +30,7 @@ fit_MVP_VB_core <- function(
     Psi0 = NULL,
     group_prior_n_c = NULL,       # deprecated; ignored
     pi_option1_by_pop = NULL,     # deprecated; ignored
-    min_fully_supported_groups = 0L,
+    min_fully_supported_groups = 2L,
     min_fully_supported_option3_groups = 1L,
     option1_fallback_when_shared_mode_off = FALSE # deprecated; ignored
 ) {
