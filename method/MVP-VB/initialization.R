@@ -10,8 +10,7 @@ get_initialization_rules <- function(
     halo_weight = 0.10,
     cross_trait_weight = 0.10,
     background_weight = 0.001,
-    ld_threshold = 0.80,
-    prior_mass = 2500
+    ld_threshold = 0.80
 ) {
   ## ------------------------------------------------------------
   ## Basic checks
@@ -80,11 +79,11 @@ get_initialization_rules <- function(
   ## ------------------------------------------------------------
   ## Inclusion-prior hyperparameters
   ##
-  ## m_global, not window-specific m, controls multiplicity.
+  ## Use the same global prior as the core algorithm.
   ## ------------------------------------------------------------
   a <- 1
 
-  pi <- prior_mass / (m_global * q)
+  pi <- 1 / (m * q)
 
   if (pi <= 0 || pi >= 1) {
     stop("The induced prior inclusion probability pi is invalid.")
